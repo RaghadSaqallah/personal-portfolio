@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="sticky top-0 bg-white shadow-[0_5px_80px_rgba(0,0,0,0.1)]">
+        <nav class="max-w-7xl px-6 mx-auto flex justify-between items-center py-6">
+            <a href="index.html">
+                <img src="images/Logo.svg" alt="logo" class="h-8 md:h-10">
+            </a>
+
+            <ul class="md:flex gap-8 hidden ">
+                <li><a href="" class="text-primary">Home</a></li>
+                <li><a href="">portfolio</a></li>
+                <li><a href="">About me</a></li>
+                <li><a href="">Testimonials</a></li>
+            </ul>
+            <div class="flex items-center gap-2">
+                <a href="" class="text-primary border border-primary py-2 px-3 md:py-3 md:px-7 rounded">Contact me</a>
+                <button class="md:hidden menu-open "><img src="images/menu.svg" class="w-8 h-8  " alt=""></button>
+            </div>
+        </nav>
+
+        <!-- mobile ul -->
+
+        <div
+            class=" bg-black/50 backdrop-blur-[1px] fixed md:hidden duration-300 top-0 opacity-0 invisible mobile-menu w-full ">
+            <ul class=" flex flex-col w-[60%] h-screen bg-light  -translate-x-full duration-500 shadow font-semibold  ">
+                <li><a href="" class="text-primary py-4 px-6 block">Home</a></li>
+                <li><a href="" class="py-4 px-6 block">portfolio</a></li>
+                <li><a href="" class="py-4 px-6 block">About me</a></li>
+                <li><a href="" class="py-4 px-6 block">Testimonials</a></li>
+            </ul>
+        </div>
+        <!-- end mobile ul -->
+    </header>
+
+    <main>
+        <!-- hero section  -->
+        <section class="bg-light py-14 md:py-28">
+            <div class="max-w-7xl px-6 mx-auto grid md:grid-cols-2 items-center">
+                <div>
+                    <h5 class="font-semibold text-xl">Hey I am John</h5>
+                    <h1 class="font-bold text-2xl md:text-5xl my-5 leading-10 md:leading-14">I created <span
+                            class="text-primary">product
+                            design</span> and
+                        brand experience </h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate tenetur dolores maiores
+                        deleniti reprehenderit repudiandae.</p>
+                    <a href="" class="bg-primary text-white py-4 px-6 inline-block mt-8 rounded">Get in Touch</a>
+                </div>
+
+                <div>
+                    <img class="w-full" src="images/hero.png" alt="personal-Pic">
+                </div>
+            </div>
+
+        </section>
+        <!-- end hero section -->
+
+        <!-- start skills section -->
+        <section class="py-14 md:py-28">
+            <div class="max-w-7xl px-6 mx-auto">
+                <h5 class="font-semibold text-xl">my skills</h5>
+                <h2 class="font-bold text-3xl md:text-5xl my-5 md:leading-14">My Expertise</h2>
+
+                <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6 mt-12 md:mt-16">
+
+                    <div class="bg-light rounded-2xl p-6">
+                        <div class="w-20 h-20 bg-white rounded shadow p-3">
+                            <img src="images/product-chain.png" alt="">
+                        </div>
+                        <h3 class="font-bold text-2xl my-4">
+                            Strategy & Direction
+                        </h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus maxime ab, numquam
+                            quo odit explicabo voluptatibus perspiciatis accusantium!</p>
+                    </div>
+
+                    <div class="bg-light rounded-2xl p-6">
+                        <div class="w-20 h-20 bg-white rounded shadow p-3">
+                            <img src="images/product-chain.png" alt="">
+                        </div>
+                        <h3 class="font-bold text-2xl my-4">
+                            Strategy & Direction
+                        </h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus maxime ab, numquam
+                            quo odit explicabo voluptatibus perspiciatis accusantium!</p>
+                    </div>
+
+
+                    <div class="bg-light rounded-2xl p-6">
+                        <div class="w-20 h-20 bg-white rounded shadow p-3">
+                            <img src="images/product-chain.png" alt="">
+                        </div>
+                        <h3 class="font-bold text-2xl my-4">
+                            Strategy & Direction
+                        </h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus maxime ab, numquam
+                            quo odit explicabo voluptatibus perspiciatis accusantium!</p>
+                    </div>
+
+
+
+                    <div class="bg-light rounded-2xl p-6">
+                        <div class="w-20 h-20 bg-white rounded shadow p-3">
+                            <img src="images/product-chain.png" alt="">
+                        </div>
+                        <h3 class="font-bold text-2xl my-4">
+                            Strategy & Direction
+                        </h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Necessitatibus maxime ab, numquam
+                            quo odit explicabo voluptatibus perspiciatis accusantium!</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- end skills section -->
+    </main>
+
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
